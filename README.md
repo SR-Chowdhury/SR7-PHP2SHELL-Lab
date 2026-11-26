@@ -2,6 +2,8 @@
 
 **CVE-2026-109618 — PHP2SHELL**
 
+### RCE achieved ≠ full system compromise.
+
 A practical documentation of the PHP2SHELL vulnerability, using the SAHMSEC classroom lab and its proof-of-concept scripts.
 
 This repository is part of my cybersecurity learning journey under **SR7 — Think Like An Attacker. Build Like A Defender.**
